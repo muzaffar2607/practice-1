@@ -1,0 +1,32 @@
+apiVersion: v1
+kind: Endpoints
+metadata:
+  annotations:
+    endpoints.kubernetes.io/last-change-trigger-time: "2026-01-21T16:38:17Z"
+  creationTimestamp: "2026-01-21T16:38:17Z"
+  labels:
+    app: practice-flask-app
+    endpoints.kubernetes.io/managed-by: endpoint-controller
+  name: practice-flask-app
+  namespace: m-jaloldinov
+  resourceVersion: "1113057"
+  uid: a0ee8e30-8208-4d3f-a0da-123d2085c22c
+subsets:
+- addresses:
+  - ip: 10.233.65.100
+    nodeName: worker-node02
+    targetRef:
+      kind: Pod
+      name: practice-flask-app-85c85b7684-555n7
+      namespace: m-jaloldinov
+      uid: d6c50df0-c817-418f-8f82-8bd4b3606efc
+  - ip: 10.233.66.114
+    nodeName: worker-node01
+    targetRef:
+      kind: Pod
+      name: practice-flask-app-85c85b7684-fxcjh
+      namespace: m-jaloldinov
+      uid: 7af7cafd-ae9b-4d42-bdec-d87e192456b9
+  ports:
+  - port: 5000
+    protocol: TCP

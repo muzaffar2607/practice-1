@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: practice-flask-app
+  name: practice-flask-app
+  namespace: m-jaloldinov
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: practice-flask-app
+  template:
+    metadata:
+      labels:
+        app: practice-flask-app
+    spec:
+      containers:
+      - image: muzaffarjaloldinov/practice-flask-app:1.0.0
+        name: practice-flask-app
